@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,27447,a=>{"use strict";var b=a.i(71645);a.s(["HtmlLangDir",0,function({lang:a,dir:c}){return(0,b.useEffect)(()=>{document.documentElement.lang=a,document.documentElement.dir=c},[a,c]),null}])}]);
